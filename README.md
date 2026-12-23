@@ -1,5 +1,5 @@
 2bfa864
-title: Rose Elizabeth
+title: Rose Revels
 role: Systems Architect
 identity: johnsonbenetton1-cmyk
 specializations:
